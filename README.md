@@ -1,6 +1,6 @@
 # Singularity Index · Auto log scale
 
-A Tampermonkey/Firefox userscript for [singularity-index.org](https://singularity-index.org/).
+A Tampermonkey userscript for [singularity-index.org](https://singularity-index.org/). Source: <https://github.com/Dao1023/singularity-index-auto-log>
 
 The site draws ~350 charts on linear axes and only four of them get a built-in
 log-scale option. Many of the rest span three to twenty-five orders of
