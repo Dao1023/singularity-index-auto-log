@@ -1,0 +1,3 @@
+# site snapshot used for analysis (3 MB + scripts) — not part of the project
+research/*
+!research/NOTES.md
