@@ -16,7 +16,7 @@ can still switch it back per chart.
 
 ## Install
 
-* Greasy Fork: <https://greasyfork.org/scripts/XXXX-singularity-index-auto-log> (todo: fill in)
+** Greasy Fork: <https://greasyfork.org/en/scripts/613352-singularity-index-auto-log-scale>
 * Or from GitHub: open
   <https://raw.githubusercontent.com/Dao1023/singularity-index-auto-log/main/singularity-index-auto-log.user.js>
   with Tampermonkey (or Violentmonkey / Greasemonkey) installed and confirm the install.
